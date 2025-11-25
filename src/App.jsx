@@ -35,7 +35,7 @@ function App() {
   }
 
   return (
-    <>
+    <div className='container'>
       <h1>Even or Odd Checker</h1>
       <input 
       type="text"
@@ -43,21 +43,22 @@ function App() {
       placeholder='Enter a number'
       name="number"
       onChange={(e)=>setInput(e.target.value)} />
-      <br />
-      <button onClick={checkInput}>Check</button>
+      <div>
+        <button className="btn" onClick={checkInput}>Check</button>
+      </div>
       { checked && (
         isNum?(
           isEven?(
             <p>The number {input} is even!</p>
           ):(
-            <p>Oops {input} is odd!</p>
+            <p>Oops, {input} is odd!</p>
           )
         ):(
           <p>Not a valid number!</p>
         )
       )
       }
-    </>
+    </div>
   )
 }
 

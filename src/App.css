@@ -1,0 +1,34 @@
+body{
+  height: 95vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container{
+  width: 30vw;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background-color: rgb(219, 215, 215);
+}
+.btn{
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  width: 21vw;
+}
+input{
+  border: none;
+  width: 20vw;
+  padding: 10px;
+  border-radius: 6px;
+}
+br{
+  margin-top: 0;
+}
